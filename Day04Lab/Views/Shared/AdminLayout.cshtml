@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Trang Admin</title>
+    <link href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <nav class="navbar navbar-inverse">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">Admin</a>
+            </div>
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="#">Người dùng</a></li>
+                <li><a href="#">Đơn hàng</a></li>
+                <li><a href="#">Đăng xuất</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-3 col-md-2 sidebar" style="background:#f8f8f8; height:100vh; border-right:1px solid #ddd;">
+                <h4 class="text-center">Menu</h4>
+                <ul class="nav nav-pills nav-stacked">
+                    <li class="active"><a href="#">Dashboard</a></li>
+                    <li><a href="#">Quản lý sản phẩm</a></li>
+                    <li><a href="#">Quản lý người dùng</a></li>
+                    <li><a href="#">Quản lý đơn hàng</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-9 col-md-10 main">
+                <h2 class="page-header">@ViewData["Title"]</h2>
+                @RenderBody()
+            </div>
+        </div>
+    </div>
+    <footer class="text-center" style="margin-top:20px; padding:10px; background:#222; color:#fff;">
+        © 2025 - Nguyễn Tuần Đạt
+    </footer>
+    <script src="http://code.jquery.com/jquery.min.js"></script>
+    <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
